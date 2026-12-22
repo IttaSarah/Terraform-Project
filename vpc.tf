@@ -1,5 +1,5 @@
 provider "aws" {
-    region = "ap-southeast-3"
+    region = "eu-central-1"
 }
 
 resource "aws_vpc" "example_vpc" {
